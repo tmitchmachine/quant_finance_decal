@@ -1,0 +1,7 @@
+.venv/
+.DS_Store
+.OTTER_LOG
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
